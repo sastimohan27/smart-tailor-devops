@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  app:
+    build: .
+    container_name: tailoring_app
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./tailor.db:/app/tailor.db
+    restart: unless-stopped
+
